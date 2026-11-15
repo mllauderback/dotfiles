@@ -151,7 +151,7 @@ fun! Comment()
     let line = getline('.')
 
     " For Python files:
-    if (&ft == 'py')
+    if (&ft == 'python')
         let cstr = '#'
     " For Assembly files:
     elseif (&ft == 's' || &ft == 'S' || &ft == 'asm')

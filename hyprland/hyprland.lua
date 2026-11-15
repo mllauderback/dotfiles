@@ -89,7 +89,7 @@ local menu        = "$HOME/.config/hypr/scripts/toggle_fzf_runner.sh"
 -- end)
 
 hl.on("hyprland.start", function()
-    hl.exec_cmd("waybar")
+--    hl.exec_cmd("waybar")
     hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
 end)
 
@@ -140,8 +140,8 @@ hl.config({
         border_size = 1,
 
         col = {
-            active_border   = { colors = {"#fabd2fee", "#d79921ee"}, angle = 45 },
-            inactive_border = "#595959aa",
+            active_border   = { colors = { "rgba(fabd2fff)", "rgba(d79921ff)" }, angle = 45 },
+            inactive_border = "rgba(595959aa)",
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -378,7 +378,7 @@ local closeWindowBind = hl.bind(mainMod .. " + C", hl.dsp.window.close())
 hl.bind(mainMod .. " + M",       hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + E",       hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V",       hl.dsp.window.float({ action = "toggle" }))
-hl.bind(mainMod .. " + SUPER_L", hl.dsp.exec_cmd(menu))
+hl.bind(mainMod .. " + SUPER_L", hl.dsp.exec_cmd(menu), { release = true })
 hl.bind(mainMod .. " + B",       hl.dsp.exec_cmd("brave"))
 hl.bind(mainMod .. " + D",       hl.dsp.exec_cmd("discord"))
 hl.bind(mainMod .. " + P",       hl.dsp.window.pseudo())
