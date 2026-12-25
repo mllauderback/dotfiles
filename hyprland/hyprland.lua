@@ -380,7 +380,7 @@ hl.bind(mainMod .. " + E",       hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V",       hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SUPER_L", hl.dsp.exec_cmd(menu), { release = true })
 hl.bind(mainMod .. " + B",       hl.dsp.exec_cmd("brave"))
-hl.bind(mainMod .. " + D",       hl.dsp.exec_cmd("discord"))
+hl.bind(mainMod .. " + D",       hl.dsp.exec_cmd("vesktop"))
 hl.bind(mainMod .. " + P",       hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J",       hl.dsp.layout("togglesplit"))    -- dwindle only
 
